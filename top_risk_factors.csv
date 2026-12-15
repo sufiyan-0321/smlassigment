@@ -1,0 +1,6 @@
+feature,importance
+numeric__monthly_income_inr,0.22786308636537647
+numeric__loan_amount_inr,0.21632920522647392
+numeric__credit_score,0.19349187511137167
+numeric__age,0.13530696734121642
+numeric__tenure_months,0.07565255094118696
